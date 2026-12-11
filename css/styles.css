@@ -450,3 +450,40 @@ footer{background:var(--ink); color:var(--neutral-300); padding:56px 0 24px;}
   .event-facts{flex-direction:column; padding:22px;}
   .tier-grid{grid-template-columns:1fr;}
 }
+
+/* Thank-you page (hidden, reached after donating) */
+.thankyou{
+  background:linear-gradient(135deg, var(--neutral-100) 0%, var(--neutral-200) 100%);
+  padding:64px 0 80px;
+}
+.thankyou-inner{max-width:820px; text-align:center;}
+.thankyou-card{
+  background:var(--paper); border-radius:24px; padding:48px 40px;
+  box-shadow:0 18px 40px rgba(63,47,34,0.12);
+}
+.thankyou-icon{
+  width:72px; height:72px; margin:0 auto 18px; border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  background:var(--yellow-light); color:var(--accent-dark); font-size:2rem;
+}
+.thankyou-card .eyebrow{color:var(--accent-dark);}
+.thankyou-card h1{font-size:2.4rem; line-height:1.2; margin:10px 0 18px; color:var(--ink);}
+.thankyou-card .lead{font-size:1.08rem; color:var(--brown-mid); margin-bottom:14px;}
+.thankyou-note{font-size:0.92rem; color:var(--muted); margin-bottom:26px;}
+.thankyou-more{margin-top:48px;}
+.thankyou-more h2{font-size:1.7rem; color:var(--ink); margin-bottom:6px;}
+.thankyou-more > p{color:var(--muted); margin-bottom:22px;}
+.thankyou-links{display:grid; grid-template-columns:repeat(3,1fr); gap:16px; text-align:left;}
+.thankyou-links a{
+  display:block; background:var(--paper); border-radius:16px; padding:20px 22px;
+  border:1px solid var(--neutral-200); color:var(--ink); text-decoration:none; transition:transform .2s, box-shadow .2s;
+}
+.thankyou-links a:hover{transform:translateY(-3px); box-shadow:0 10px 22px rgba(63,47,34,0.12);}
+.thankyou-links strong{display:block; color:var(--accent-dark); font-size:1.05rem; margin-bottom:4px;}
+.thankyou-links a > span{font-size:0.92rem; color:var(--brown-light);}
+@media (max-width:860px){
+  .thankyou{padding:40px 0 56px;}
+  .thankyou-card{padding:36px 22px;}
+  .thankyou-card h1{font-size:1.9rem;}
+  .thankyou-links{grid-template-columns:1fr;}
+}
