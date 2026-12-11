@@ -138,6 +138,7 @@ givebutter-widget{display:inline-block;}
   width:240px; height:240px; flex-shrink:0; border-radius:50%; border:4px solid #fff;
   background:#fff; object-fit:contain; padding:14px; box-shadow:0 20px 45px rgba(46,35,24,0.28);
 }
+video.hero-logo{object-fit:contain; padding:10px; display:block;}
 .eyebrow{
   color:var(--accent-dark); text-transform:uppercase; letter-spacing:2px; font-size:0.78rem; font-weight:600;
 }
@@ -242,6 +243,11 @@ section{padding:76px 0;}
 .sponsor-page .event-date-month{background:var(--sponsor); color:var(--ink);}
 .sponsor-page .event-facts{border-top:5px solid var(--sponsor);}
 .sponsor-page .sponsor-date{border-left:5px solid var(--sponsor);}
+.badge-extended{display:inline-block; background:var(--accent-dark); color:#fff; font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:1px; padding:3px 9px; border-radius:999px; vertical-align:middle; margin-bottom:4px;}
+.date-was{color:var(--brown-light); text-decoration-thickness:2px; text-decoration-color:var(--accent-dark); font-weight:500;}
+.date-new{color:var(--accent-dark); font-weight:800;}
+.event-date-day .date-was{display:block; font-size:0.85rem; line-height:1; margin-bottom:2px;}
+.sponsor-page .sponsor-date-extended{border-color:var(--accent-dark); border-left-color:var(--accent-dark); background:var(--paper); box-shadow:0 0 0 2px rgba(181,82,43,0.15);}
 
 .faq{background:var(--cream);}
 .faq-item{
@@ -432,6 +438,7 @@ footer{background:var(--ink); color:var(--neutral-300); padding:56px 0 24px;}
   .page-hero-media{order:-1; max-width:360px; margin:0 auto;}
   .hero-inner{flex-direction:column; text-align:center;}
   .hero-logo{width:140px; height:140px; order:-1;}
+  video.hero-logo{padding:6px;}
   .hero-ctas{justify-content:center;}
   nav{
     display:none; position:absolute; top:100%; left:0; right:0; background:var(--ink);
