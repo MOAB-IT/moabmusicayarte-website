@@ -518,6 +518,7 @@ html[data-lang="en"] .sponsor-marquee span[data-i18n-en], html[data-lang="es"] .
 .sponsor-chip--inkind, .sponsor-chip--partner{height:60px;}
 .sponsor-chip.sponsor-chip--boost{height:84px;}
 .sponsor-chip.sponsor-chip--boost-lg{height:104px;}
+.sponsor-chip.sponsor-chip--boost-md{height:92px;}
 @media (prefers-reduced-motion: reduce){
   .sponsor-marquee-inner{animation:none; flex-wrap:wrap; justify-content:center; width:auto; padding:6px 24px;}
   .sponsor-chip[aria-hidden="true"]{display:none;}
@@ -550,6 +551,8 @@ html[data-lang="en"] .sponsor-marquee span[data-i18n-en], html[data-lang="es"] .
 .sponsor-card.sponsor-card--boost .sponsor-card-logo{height:160px;}
 .sponsor-card.sponsor-card--boost-lg{width:min(340px,100%);}
 .sponsor-card.sponsor-card--boost-lg .sponsor-card-logo{height:210px;}
+.sponsor-card.sponsor-card--boost-md{width:min(310px,100%);}
+.sponsor-card.sponsor-card--boost-md .sponsor-card-logo{height:180px;}
 @media (max-width:640px){
   .sponsor-card--deluxe .sponsor-card-logo{height:180px;}
   .sponsor-card--premium .sponsor-card-logo{height:150px;}
@@ -561,4 +564,7 @@ html[data-lang="en"] .sponsor-marquee span[data-i18n-en], html[data-lang="es"] .
   .sponsor-chip.sponsor-chip--boost-lg{height:84px;}
   .sponsor-card.sponsor-card--boost-lg{width:100%;}
   .sponsor-card.sponsor-card--boost-lg .sponsor-card-logo{height:150px;}
+  .sponsor-chip.sponsor-chip--boost-md{height:76px;}
+  .sponsor-card.sponsor-card--boost-md{width:100%;}
+  .sponsor-card.sponsor-card--boost-md .sponsor-card-logo{height:130px;}
 }
