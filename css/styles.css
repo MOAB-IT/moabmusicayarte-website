@@ -336,6 +336,10 @@ p.event-tickets-note{text-align:center; max-width:680px; margin:22px auto 0;}
 .events-feature-text{padding:28px 32px 28px 0;}
 .events-feature-text h3{margin:8px 0 8px; font-size:1.5rem; color:var(--ink);}
 .events-feature-text p{margin:0 0 18px; color:var(--muted);}
+.coming-up{margin:0 0 40px; padding:32px; border-radius:var(--radius); background:var(--neutral-100); border:1px solid var(--border); border-left:5px solid var(--accent-dark); text-align:center;}
+.coming-up h3{margin:8px 0 10px; font-size:1.5rem; color:var(--ink);}
+.coming-up p{max-width:640px; margin:0 auto 20px; color:var(--muted);}
+.coming-up-links{display:flex; gap:12px; justify-content:center; flex-wrap:wrap;}
 
 /* SPONSOR PAGE */
 .sponsor-why{display:grid; grid-template-columns:repeat(2,1fr); gap:22px;}
@@ -493,4 +497,56 @@ footer{background:var(--ink); color:var(--neutral-300); padding:56px 0 24px;}
   .thankyou-card{padding:36px 22px;}
   .thankyou-card h1{font-size:1.9rem;}
   .thankyou-links{grid-template-columns:1fr;}
+}
+
+/* SPONSOR MARQUEE (home) */
+.sponsor-marquee{background:var(--paper); padding:28px 0 32px; border-bottom:1px solid var(--border);}
+.sponsor-marquee-head{display:flex; justify-content:space-between; align-items:baseline; gap:12px; flex-wrap:wrap; margin-bottom:18px;}
+.sponsor-marquee-label{margin:0; font-size:0.78rem; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--accent-dark);}
+.sponsor-marquee-link{font-size:0.9rem; font-weight:600; color:var(--accent-dark); text-decoration:none;}
+html[data-lang="en"] .sponsor-marquee span[data-i18n-en], html[data-lang="es"] .sponsor-marquee span[data-i18n-es]{display:inline;}
+.sponsor-marquee-track{overflow:hidden; -webkit-mask-image:linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image:linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);}
+.sponsor-marquee-inner{display:flex; align-items:center; gap:28px; width:max-content; margin:0; padding:6px 0; list-style:none; animation:sponsor-marquee 45s linear infinite;}
+.sponsor-marquee-track:hover .sponsor-marquee-inner{animation-play-state:paused;}
+@keyframes sponsor-marquee{from{transform:translateX(0);} to{transform:translateX(calc(-50% - 14px));}}
+.sponsor-chip{flex-shrink:0; background:#fff; border:1px solid var(--border); border-radius:12px; padding:6px; box-shadow:0 6px 16px rgba(46,35,24,0.08);}
+.sponsor-chip img{display:block; height:100%; width:auto; border-radius:8px;}
+.sponsor-chip--deluxe{height:104px; border:2px solid var(--sponsor);}
+.sponsor-chip--premium{height:92px;}
+.sponsor-chip--platinum{height:80px;}
+.sponsor-chip--basic{height:68px;}
+.sponsor-chip--inkind, .sponsor-chip--partner{height:60px;}
+@media (prefers-reduced-motion: reduce){
+  .sponsor-marquee-inner{animation:none; flex-wrap:wrap; justify-content:center; width:auto; padding:6px 24px;}
+  .sponsor-chip[aria-hidden="true"]{display:none;}
+  .sponsor-marquee-track{-webkit-mask-image:none; mask-image:none;}
+}
+
+/* SPONSORS PAGE */
+.sponsors-list{background:var(--paper);}
+.sponsor-tier{margin-top:44px;}
+.sponsor-tier-title{text-align:center; font-size:0.85rem; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--accent-dark); margin:0 0 18px;}
+.sponsor-tier-title::before, .sponsor-tier-title::after{content:""; display:inline-block; width:36px; height:1px; background:var(--neutral-400); vertical-align:middle; margin:0 12px;}
+.sponsor-tier-grid{display:flex; flex-wrap:wrap; justify-content:center; gap:22px;}
+.sponsor-card{margin:0; background:#fff; border:1px solid var(--border); border-radius:var(--radius); box-shadow:var(--shadow); padding:16px; display:flex; flex-direction:column; align-items:center; gap:12px;}
+.sponsor-card-logo{display:flex; align-items:center; justify-content:center; width:100%;}
+.sponsor-card-logo img{max-width:100%; max-height:100%; object-fit:contain; border-radius:8px;}
+.sponsor-card figcaption{font-size:0.92rem; font-weight:600; color:var(--ink); text-align:center;}
+.sponsor-card--deluxe{width:min(560px,100%); border:2px solid var(--sponsor); padding:24px;}
+.sponsor-card--deluxe .sponsor-card-logo{height:240px;}
+.sponsor-card--deluxe figcaption{font-size:1.1rem;}
+.sponsor-card--premium{width:min(420px,100%);}
+.sponsor-card--premium .sponsor-card-logo{height:190px;}
+.sponsor-card--platinum{width:min(320px,100%);}
+.sponsor-card--platinum .sponsor-card-logo{height:140px;}
+.sponsor-card--basic{width:min(250px,100%);}
+.sponsor-card--basic .sponsor-card-logo{height:110px;}
+.sponsor-card--inkind, .sponsor-card--partner{width:min(230px,100%);}
+.sponsor-card--inkind .sponsor-card-logo, .sponsor-card--partner .sponsor-card-logo{height:100px;}
+@media (max-width:640px){
+  .sponsor-card--deluxe .sponsor-card-logo{height:180px;}
+  .sponsor-card--premium .sponsor-card-logo{height:150px;}
+  .sponsor-card--basic, .sponsor-card--inkind, .sponsor-card--partner{width:calc(50% - 11px);}
+  .sponsor-card--basic .sponsor-card-logo, .sponsor-card--inkind .sponsor-card-logo, .sponsor-card--partner .sponsor-card-logo{height:80px;}
+  .sponsor-chip--deluxe{height:84px;} .sponsor-chip--premium{height:76px;} .sponsor-chip--platinum{height:66px;} .sponsor-chip--basic{height:58px;} .sponsor-chip--inkind, .sponsor-chip--partner{height:52px;}
 }
