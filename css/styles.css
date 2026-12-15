@@ -139,7 +139,7 @@ givebutter-widget{display:inline-block;}
   background:#fff; object-fit:contain; padding:14px; box-shadow:0 20px 45px rgba(46,35,24,0.28);
 }
 video.hero-logo{object-fit:contain; padding:10px; display:block;}
-.hero-logo.hero-logo--anim{object-fit:contain; padding:10px; display:block;}
+.hero-logo.hero-logo--anim{width:310px; height:310px; object-fit:contain; padding:45px; display:block;}
 .eyebrow{
   color:var(--accent-dark); text-transform:uppercase; letter-spacing:2px; font-size:0.78rem; font-weight:600;
 }
@@ -444,7 +444,7 @@ footer{background:var(--ink); color:var(--neutral-300); padding:56px 0 24px;}
   .hero-inner{flex-direction:column; text-align:center;}
   .hero-logo{width:140px; height:140px; order:-1;}
   video.hero-logo{padding:6px;}
-  .hero-logo.hero-logo--anim{padding:6px;}
+  .hero-logo.hero-logo--anim{width:180px; height:180px; padding:26px;}
   .hero-ctas{justify-content:center;}
   nav{
     display:none; position:absolute; top:100%; left:0; right:0; background:var(--ink);
