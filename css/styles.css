@@ -242,6 +242,14 @@ section{padding:76px 0;}
 .statement .btn:hover{transform:translateY(-2px); box-shadow:0 8px 18px rgba(181,82,43,0.35);}
 .statement .btn.btn-sponsor{background:var(--sponsor); color:var(--ink);}
 .statement .btn.btn-sponsor:hover{box-shadow:0 8px 18px rgba(243,156,52,0.45);}
+/* Stay connected (Givebutter signup form) */
+.stay-connected{background:var(--paper);}
+.stay-connected-inner{display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center;}
+.stay-connected-text .eyebrow{color:var(--accent-dark);}
+.stay-connected-text h2{font-size:2rem; margin:10px 0 14px; color:var(--ink);}
+.stay-connected-text p{color:var(--muted); font-size:1.03rem;}
+.stay-connected-form{min-height:120px;}
+@media (max-width:820px){ .stay-connected-inner{grid-template-columns:1fr; gap:24px;} }
 /* Sponsor page accents */
 .sponsor-page .event-date-month{background:var(--sponsor); color:var(--ink);}
 .sponsor-page .event-facts{border-top:5px solid var(--sponsor);}
