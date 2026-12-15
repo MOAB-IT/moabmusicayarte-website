@@ -139,7 +139,9 @@ givebutter-widget{display:inline-block;}
   background:#fff; object-fit:contain; padding:14px; box-shadow:0 20px 45px rgba(46,35,24,0.28);
 }
 video.hero-logo{object-fit:contain; padding:10px; display:block;}
-.hero-logo.hero-logo--anim{width:310px; height:310px; object-fit:contain; padding:45px; display:block;}
+.hero-logo-stack{position:relative; width:300px; height:300px; flex-shrink:0;}
+.hero-logo-stack::before{content:""; position:absolute; inset:0; z-index:0; border-radius:50%; background:#fff; border:4px solid #fff; box-shadow:0 20px 45px rgba(46,35,24,0.28);}
+.hero-logo-anim{position:absolute; z-index:1; left:50%; top:50%; width:266px; height:266px; transform:translate(-50%,-50%); display:block; pointer-events:none;}
 .eyebrow{
   color:var(--accent-dark); text-transform:uppercase; letter-spacing:2px; font-size:0.78rem; font-weight:600;
 }
@@ -444,7 +446,8 @@ footer{background:var(--ink); color:var(--neutral-300); padding:56px 0 24px;}
   .hero-inner{flex-direction:column; text-align:center;}
   .hero-logo{width:140px; height:140px; order:-1;}
   video.hero-logo{padding:6px;}
-  .hero-logo.hero-logo--anim{width:180px; height:180px; padding:26px;}
+  .hero-logo-stack{width:180px; height:180px; order:-1;}
+  .hero-logo-anim{width:156px; height:156px;}
   .hero-ctas{justify-content:center;}
   nav{
     display:none; position:absolute; top:100%; left:0; right:0; background:var(--ink);
